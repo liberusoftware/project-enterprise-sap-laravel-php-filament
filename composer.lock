@@ -5025,16 +5025,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.14",
+            "version": "2.10.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39"
+                "reference": "6834fd5fd833f721fdfe2786b91a06516a47acd9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
-                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6834fd5fd833f721fdfe2786b91a06516a47acd9",
+                "reference": "6834fd5fd833f721fdfe2786b91a06516a47acd9",
                 "shasum": ""
             },
             "require": {
@@ -5124,7 +5124,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-17T13:36:52+00:00"
+            "time": "2026-12-18T04:09:16+00:00"
         },
         {
             "name": "league/config",
@@ -7310,16 +7310,16 @@
         },
         {
             "name": "liberusoftware/module-billing-invoicing",
-            "version": "0.2.2",
+            "version": "0.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-module-billing-invoicing.git",
-                "reference": "e7a1236acad58242afff1f9b25cb76a4198b0223"
+                "reference": "f177a4ae99b9f8055a16b1ab89f2a773a83e3497"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-module-billing-invoicing/zipball/e7a1236acad58242afff1f9b25cb76a4198b0223",
-                "reference": "e7a1236acad58242afff1f9b25cb76a4198b0223",
+                "url": "https://api.github.com/repos/liberusoftware/module-module-billing-invoicing/zipball/f177a4ae99b9f8055a16b1ab89f2a773a83e3497",
+                "reference": "f177a4ae99b9f8055a16b1ab89f2a773a83e3497",
                 "shasum": ""
             },
             "require": {
@@ -7348,9 +7348,9 @@
             "description": "Provider-neutral invoicing schedules, lines, tax, credits, adjustments, PDFs, delivery, and finalization.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-module-billing-invoicing/issues",
-                "source": "https://github.com/liberusoftware/module-module-billing-invoicing/tree/v0.2.2"
+                "source": "https://github.com/liberusoftware/module-module-billing-invoicing/tree/v0.2.3"
             },
-            "time": "2026-12-16T20:45:12+00:00"
+            "time": "2026-12-17T18:56:01+00:00"
         },
         {
             "name": "liberusoftware/module-billing-orders",
@@ -9104,16 +9104,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.15.2",
+            "version": "3.16.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "43b160763c066ffa86450b215fde6253e5c866b1"
+                "reference": "17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
-                "reference": "43b160763c066ffa86450b215fde6253e5c866b1",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c",
+                "reference": "17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c",
                 "shasum": ""
             },
             "require": {
@@ -9200,13 +9200,9 @@
                 {
                     "url": "https://opencollective.com/Carbon#sponsor",
                     "type": "opencollective"
-                },
-                {
-                    "url": "https://tidelift.com/subscription/pkg/packagist-nesbot-carbon?utm_source=packagist-nesbot-carbon&utm_medium=referral&utm_campaign=readme",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-12-02T10:25:43+00:00"
+            "time": "2026-12-17T21:43:21+00:00"
         },
         {
             "name": "nette/php-generator",
